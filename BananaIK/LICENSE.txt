@@ -1,0 +1,1 @@
+Can be copied but make it fun and dont use for hacking, this is open source released on github. This module is built on windows 7 or 11 (idk) and add ideas. we made a tiny example for you. find it at TestProjectForYou.py, Bye!
